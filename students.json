@@ -1,0 +1,44 @@
+[
+    {
+        "Name": "Gokul M",
+        "Age": 24,
+        "Marks": [
+            23,
+            43,
+            42
+        ],
+        "Subjects": [
+            "KJNFV",
+            "VKN",
+            "RFKRF"
+        ]
+    },
+    {
+        "Name": "GM",
+        "Age": 24,
+        "Marks": [
+            23,
+            43,
+            42
+        ],
+        "Subjects": [
+            "Krvr",
+            "VgerN",
+            "tgF"
+        ]
+    },
+    {
+        "Name": "ul M",
+        "Age": 24,
+        "Marks": [
+            23,
+            43,
+            42
+        ],
+        "Subjects": [
+            "KJNFV",
+            "VKN",
+            "RFKRF"
+        ]
+    }
+]

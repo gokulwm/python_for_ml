@@ -49,10 +49,7 @@ def make_it_swim(obj):
 
 lis1 = [Duck(), Airplane(), Fish()]
 for li in lis1:
-    if type(li) == Duck:
+    if hasattr(li, "fly"):
         make_it_fly(li)
-        make_it_swim(li)
-    elif type(li) == Airplane:
-        make_it_fly(li)
-    elif type(li) == Fish:
+    if hasattr(li, "swim"):
         make_it_swim(li)

@@ -19,12 +19,13 @@ class Shape(ABC):
         self.area = 0
     @abstractmethod
     def calc_area(self):
-        #print("Hi") having this uncommented is useless as anyways it not gonna execute
-        pass
+        print("Hi") #having this uncommented is useless as anyways it not gonna execute, if no explicit call to this is done from child methods
+        #pass
     def describe(self):
         print("Calculating shape area")
 class Circle(Shape):
     def calc_area(self, r):
+        super().calc_area()
         self.r = r
         self.area = math.pi * (r ** 2)
 class Rectangle(Shape):
@@ -35,6 +36,9 @@ class Rectangle(Shape):
 class Triangle(Shape):
     pass
 
+
+class A:
+    pass
 r = Rectangle()
 c = Circle()
 r.calc_area(34, 23)
@@ -44,4 +48,7 @@ print(c.area)
 r.describe()
 c.describe()
 #t = Triangle() error because it is abstract since it has not implemented the abstract method
-s = Shape()
+#s = Shape()
+
+Shape.calc_area(c)
+Shape.calc_area(A())

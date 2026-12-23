@@ -65,4 +65,18 @@ class Point:
     y:int
 
 p1 = Point(2, 2)
-p.x = 2
+#p1.x = 2 #gives out error
+
+#Comparison dataclass
+
+@dataclass(order = True)
+class A:
+    a:int
+    b:int
+a1 = A(12, 23)
+a2 = A(12, 23)
+print(a1 < a2)
+print(a1 > a2)
+print(a1 == a2)
+
+#print(Point(2, 2) < p1) #not possible without order parameter

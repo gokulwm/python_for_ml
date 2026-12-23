@@ -12,7 +12,7 @@ st1 = stu()
 print(st1.s1)
 print(st1._s2)
 #print(st1.___s3)
-print(stu._stu___s3)
+print(stu._stu___s3)  #name mangling
 print(st1.s3)
 #st1.__sh()
 st1._stu__sh()

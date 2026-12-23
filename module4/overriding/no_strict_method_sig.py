@@ -1,6 +1,6 @@
 class A:
     def show(self):
-        print("Paren")
+        print("Parent")
 class B(A):
     def show(self, name): #this is overrding, but no strict method seignature is followed
         print(name, "from Child")

@@ -15,5 +15,5 @@ a, *b, c = (10, 20)
 print(a, b, c)
 
 #common methods
-#print(ans.count(10), ans.index(100))
-print(ans[0])
+print(ans.count(10), ans.index(30))
+print(ans[0]) #indexing is possible

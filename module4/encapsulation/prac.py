@@ -22,7 +22,7 @@ p1 = Person(90)
 print(p1.age)
 p1.age = 91
 print(p1.age)
-p1.age = 121
+#p1.age = 121
 print(p1.age)
 
 """Create a Circle class:
@@ -32,7 +32,7 @@ print(p1.age)
 
 class Circle:
     def __init__(self, radius):
-        self.radius = radius
+        self.__radius = radius
     @property
     def area(self):
         self.__area = 3.14*(self.__radius**2)

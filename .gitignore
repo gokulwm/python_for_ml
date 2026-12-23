@@ -2,3 +2,5 @@ notes/
 .venv/
 .ipynb_checkpoints
 __pycache__/
+.venv-course
+.vscode

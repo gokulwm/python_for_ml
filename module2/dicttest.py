@@ -70,4 +70,3 @@ for id, det in students.items():
         det["marks"][0] = 100
 
 print(students)
-    

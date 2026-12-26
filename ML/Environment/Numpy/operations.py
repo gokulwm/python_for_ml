@@ -6,6 +6,7 @@ import numpy as np
 
 #By number
 #Each operation is applied to individual number in the array
+#These are also called as broadcasting
 arr1 = np.arange(0, 11)
 print(arr1)
 print()

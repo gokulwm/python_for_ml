@@ -41,3 +41,8 @@ print(dt.tail(24))
 print()
 print(dt.describe())
 print()
+
+#Creation from dict
+
+df = pd.DataFrame({"A":[10, 20, 30], "B":[40, 50, 60]})
+print(df)
